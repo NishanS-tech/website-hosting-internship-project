@@ -1,0 +1,53 @@
+body{ 
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 25px;
+}
+
+h1{
+    color: #333;
+}
+
+#Emoji{
+    margin: 25px 0;
+}
+
+.Emoji-btn{
+    font-size: 40px;
+    margin: 10px;
+    padding: 10px;
+    cursor: pointer;
+    transition: transform 0.5s;
+    border: none;
+}
+
+.Emoji-btn:hover{
+    transform: scale(1.2);
+}
+
+.Emoji-display{
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.Result-emoji{
+    font-size: 30px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+#Random-emoji{
+    font-size: 50px;
+    margin: 20px 0;
+}
+
+
+#Play-again{
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
